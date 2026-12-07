@@ -1,11 +1,11 @@
-# Holt stündlich die AH-Stände von Blizzard und legt jede Datei in einem Release pro Tag ab
-# (Tag snap-JJJJ-MM-TT). Releases älter als KEEP_DAYS werden gelöscht.
+﻿# Holt stÃ¼ndlich die AH-StÃ¤nde von Blizzard und legt jede Datei in einem Release pro Tag ab
+# (Tag snap-JJJJ-MM-TT). Releases Ã¤lter als KEEP_DAYS werden gelÃ¶scht.
 # Der PC holt fehlende Dateien mit cloud_sync.py (Ordner ah-abruf) nach raw/.
 name: fetch
 
 on:
   schedule:
-    - cron: "27,57 * * * *"   # zweimal je Stunde: GitHub lässt geplante Läufe manchmal ausfallen
+    - cron: "27,57 * * * *"   # zweimal je Stunde: GitHub lÃ¤sst geplante LÃ¤ufe manchmal ausfallen
   workflow_dispatch:
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Fetch snapshots
         env:
